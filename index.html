@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Muhammad Ahmad Usman — Tech Portfolio</title>
+
+<meta name="description" content="Muhammad Ahmad Usman — Aspiring Python Developer, AI & ML Explorer, and Frontend Web Developer based in Chiniot, Pakistan. View my projects and get in touch." />
+<meta name="author" content="Muhammad Ahmad Usman" />
+<meta property="og:title" content="Muhammad Ahmad Usman — Portfolio" />
+<meta property="og:description" content="Aspiring Python Developer | AI & ML Explorer | Frontend Web Developer. Passionate about coding, building functional tools, and delivering intelligent solutions." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Muhammad Ahmad Usman — Portfolio" />
+<meta name="twitter:description" content="Aspiring Python Developer | AI & ML Explorer | Frontend Web Developer." />
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'><text y='32' font-size='32'>🐍</text></svg>" />
+
+<link rel="preload" as="image" href="profile.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+
+<noscript>
+  <style>body { opacity: 1 !important; }</style>
+</noscript>
+</head>
+<body>
+
+  <div id="cursor" class="cursor" aria-hidden="true"></div>
+  <div id="cursorTrail" class="cursor-trail" aria-hidden="true"></div>
+  <div class="noise"></div>
+
+  <nav id="nav" class="nav">
+    <a href="#" class="nav-logo" aria-label="Back to home">
+      <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="tech-logo">
+        <polyline points="16 18 22 12 16 6"></polyline>
+        <polyline points="8 6 2 12 8 18"></polyline>
+      </svg>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about"    class="nav-link">About</a></li>
+      <li><a href="#skills"   class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact"  class="nav-link">Contact</a></li>
+    </ul>
+    <button id="hamburger" class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div id="mobileNav" class="mobile-nav" aria-hidden="true">
+    <ul>
+      <li><a href="#about"    class="mobile-link">About</a></li>
+      <li><a href="#skills"   class="mobile-link">Skills</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#contact"  class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <section id="home" class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="container hero-content">
+      <div class="hero-tag">Open for Opportunities</div>
+      <h1 class="hero-title">
+        <span class="line">Muhammad</span>
+        <span class="line">Ahmad <em class="accent">Usman</em></span>
+      </h1>
+      <p class="hero-sub">
+        Aspiring Python Developer | AI &amp; ML Explorer | Frontend Web Developer. Passionate about coding, building functional tools, and delivering intelligent technical solutions.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact"  class="btn btn-ghost">Let's Talk</a>
+        <a href="resume.pdf" download class="btn btn-ghost">Download CV ↓</a>
+      </div>
+    </div>
+
+    <div class="hero-marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Python Development</span><span>✦</span>
+        <span>Machine Learning</span><span>✦</span>
+        <span>Artificial Intelligence</span><span>✦</span>
+        <span>HTML &amp; CSS</span><span>✦</span>
+        <span>JavaScript</span><span>✦</span>
+        <span>Neural Networks</span><span>✦</span>
+        <span>Responsive Layouts</span><span>✦</span>
+        <span>Data Analysis</span><span>✦</span>
+        <span>Python Development</span><span>✦</span>
+        <span>Machine Learning</span><span>✦</span>
+        <span>Artificial Intelligence</span><span>✦</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="container">
+      <p class="section-label reveal-up">My Journey</p>
+      <h2 class="section-title reveal-up">Engineering the <em class="accent">Future.</em></h2>
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="about-image-wrap">
+            <img src="profile.jpg" alt="Muhammad Ahmad Usman" class="about-image-actual" loading="lazy" />
+            <div class="about-image-deco" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div class="about-right">
+          <p class="about-bio">I am an aspiring <strong>Python &amp; Frontend Developer</strong> currently pursuing my <strong>BS in Computer Science</strong> at the University of Agriculture, Faisalabad. My academic background stems from a foundation in Pre-medical from Masoomeen College, Chiniot.</p>
+          <p class="about-bio">I possess a deep passion for exploring cutting-edge technology. My primary focus includes foundational knowledge in <strong>Artificial Intelligence, Machine Learning, and Web Development (HTML, CSS &amp; JavaScript)</strong>. I thrive on translating logic into clean, functional code.</p>
+          <p class="about-bio">As a quick learner who loves building projects — from automation scripts to functional UI layouts — I am eager to bring my hands-on experience and enthusiasm to a dynamic team environment.</p>
+
+          <div class="about-stats">
+            <div class="stat">
+              <div class="stat-num"><span class="stat-num-counter" data-target="4">0</span>+</div>
+              <p>Projects Built</p>
+            </div>
+            <div class="stat">
+              <div class="stat-num"><span class="stat-num-counter" data-target="3">0</span>+</div>
+              <p>Tech Domains</p>
+            </div>
+            <div class="stat">
+              <div class="stat-num"><span class="stat-num-counter" data-target="2">0</span>+</div>
+              <p>Years Coding</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section skills">
+    <div class="container">
+      <p class="section-label reveal-up">My Toolkit</p>
+      <h2 class="section-title reveal-up">Core <em class="accent">Skills.</em></h2>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon"><span aria-hidden="true">🐍</span></div>
+          <h3>Python Development</h3>
+          <ul>
+            <li>Data Types &amp; Loops</li>
+            <li>Functions &amp; Classes</li>
+            <li>Sets, Lists, Dictionaries</li>
+            <li>Automation Scripts</li>
+            <li>Data Analysis</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><span aria-hidden="true">🤖</span></div>
+          <h3>Artificial Intelligence</h3>
+          <ul>
+            <li>Foundational AI Concepts</li>
+            <li>Neural Networks</li>
+            <li>Image Classifiers</li>
+            <li>Simple Chatbots</li>
+            <li>AI Productivity Tools</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><span aria-hidden="true">🧠</span></div>
+          <h3>Machine Learning</h3>
+          <ul>
+            <li>Supervised Learning</li>
+            <li>Unsupervised Learning</li>
+            <li>Prediction Models</li>
+            <li>Classification Tasks</li>
+            <li>Algorithm Fundamentals</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><span aria-hidden="true">🌐</span></div>
+          <h3>Frontend Web Dev</h3>
+          <ul>
+            <li>HTML5 &amp; CSS3</li>
+            <li>JavaScript (ES6+)</li>
+            <li>Responsive Layouts</li>
+            <li>Animations &amp; Transitions</li>
+            <li>User-Friendly Designs</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section projects">
+    <div class="container">
+      <p class="section-label reveal-up">My Work</p>
+      <h2 class="section-title reveal-up">Featured <em class="accent">Projects.</em></h2>
+      <div class="projects-grid">
+
+        <div class="project-card featured reveal-up">
+          <div>
+            <div class="project-number">01</div>
+            <div class="project-tags">
+              <span>LLM</span><span>Machine Learning</span><span>Python</span>
+            </div>
+            <h3>Medical Finetuning With QLoRA</h3>
+            <p>Efficiently fine-tuned a medical large language model (LLM) using QLoRA and Unsloth in Google Colab. Optimized for advanced natural language processing tasks in the healthcare domain.</p>
+            <div class="project-links">
+              <a href="https://github.com/ma-usman-pro/task-2" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+            </div>
+          </div>
+          <div class="project-preview" aria-hidden="true">
+            <div class="project-mock">
+              <div class="mock-bar" style="width: 70%"></div>
+              <div class="mock-lines">
+                <div style="width: 100%"></div>
+                <div style="width: 85%"></div>
+                <div style="width: 50%"></div>
+              </div>
+              <div class="mock-chart">
+                <div style="height: 50%"></div>
+                <div style="height: 80%"></div>
+                <div style="height: 40%"></div>
+                <div style="height: 95%"></div>
+                <div style="height: 60%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up">
+          <div class="project-number">02</div>
+          <div class="project-tags">
+            <span>Python</span><span>Logic</span><span>Automation</span>
+          </div>
+          <h3>Mini Expense Tracker</h3>
+          <p>A functional application engineered to manage and calculate daily expenses. Built utilizing strong foundational knowledge of data types, loops, functions, and Python data structures.</p>
+          <div class="project-links">
+            <a href="https://github.com/ma-usman-pro/Mini-Expense-Tracker" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up">
+          <div class="project-number">03</div>
+          <div class="project-tags">
+            <span>Machine Learning</span><span>Computer Vision</span><span>Python</span>
+          </div>
+          <h3>Handwritten Digit Recognition</h3>
+          <p>An intelligent machine learning model trained to accurately recognize and classify handwritten characters. Built using neural networks and image processing techniques to handle complex visual data.</p>
+          <div class="project-links">
+            <a href="https://github.com/ma-usman-pro/ml-project" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up">
+          <div class="project-number">04</div>
+          <div class="project-tags">
+            <span>Python</span><span>Problem Solving</span><span>Scripts</span>
+          </div>
+          <h3>CodeAlpha Tasks</h3>
+          <p>A collection of algorithmic tasks and automation scripts developed during practical coding challenges, demonstrating solid problem-solving skills and clean code architecture.</p>
+          <div class="project-links">
+            <a href="https://github.com/ma-usman-pro/codealpha_tasks" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container">
+      <p class="section-label reveal-up">Get In Touch</p>
+      <h2 class="section-title reveal-up">Let's <em class="accent">Connect.</em></h2>
+      <p class="contact-sub reveal-up">I am always looking for dynamic environments to bring my Python, AI, and Frontend skills to life. My inbox is open.</p>
+
+      <div class="form-row">
+        <div class="contact-info-list reveal-up">
+          <a href="mailto:mahmadusman61@gmail.com"><span aria-hidden="true">📧</span> mahmadusman61@gmail.com</a>
+          <a href="tel:+923271188084"><span aria-hidden="true">📞</span> +92 327 1188084</a>
+          <a href="https://linkedin.com/in/m-ahmad-usman-319874370" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🔗</span> LinkedIn Profile</a>
+          <a href="https://github.com/ma-usman-pro" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">💻</span> GitHub Profile</a>
+          <span><span aria-hidden="true">🏠</span> Chiniot, Punjab, Pakistan</span>
+        </div>
+
+        <form id="contactForm" class="contact-form reveal-up">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Hello Ahmad, I have an opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message ✦</button>
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="currentYear">2026</span> Muhammad Ahmad Usman. All rights reserved.</p>
+    <a href="#home" class="back-top">Back to top ↑</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes chart-grow { from { transform: scaleY(0); transform-origin: bottom; } to { transform: scaleY(1); transform-origin: bottom; } }
+@keyframes pulse-ring { 0% { transform: scale(0.9); opacity: 0.8; } 100% { transform: scale(1.4); opacity: 0; } }
+
+/* ── REVEAL CLASSES ── */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.7s cubic-bezier(0.4,0,0.2,1), transform 0.7s cubic-bezier(0.4,0,0.2,1);
+}
+.reveal-up.visible { opacity: 1; transform: translateY(0); }
+.reveal-fade { opacity: 0; transition: opacity 0.8s ease; }
+.reveal-fade.visible { opacity: 1; }
+
+/* ── HERO ANIMATIONS ── */
+.hero-tag  { animation: fadeUp 0.7s 0.2s  ease both; }
+.hero-title { animation: fadeUp 0.7s 0.35s ease both; }
+.hero-sub  { animation: fadeUp 0.7s 0.5s  ease both; }
+.hero-cta  { animation: fadeUp 0.7s 0.65s ease both; }
+.hero-marquee { animation: fadeIn 1s 0.9s ease both; }
+
+/* PULSE DOT */
+.hero-tag::after {
+  content: ''; display: inline-block; width: 7px; height: 7px;
+  background: var(--accent-dim); border-radius: 50%; margin-left: 0.25rem;
+  position: relative; top: -1px; box-shadow: 0 0 0 0 rgba(42, 157, 143, 0.6);
+  animation: pulse-ring 2s ease-out infinite;
+}
+.marquee-track { animation: marquee 20s linear infinite; }
+
+/* ── SKILL CARDS ── */
+.skill-card {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.5s ease, transform 0.5s ease, background var(--transition);
+}
+.skill-card.visible { opacity: 1; transform: translateY(0); }
+.skill-card:nth-child(1) { transition-delay: 0.1s; }
+.skill-card:nth-child(2) { transition-delay: 0.2s; }
+.skill-card:nth-child(3) { transition-delay: 0.3s; }
+.skill-card:nth-child(4) { transition-delay: 0.4s; }
+
+/* ── PROJECT CARDS ── */
+.project-card {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.5s ease, transform 0.5s ease, border-color var(--transition), box-shadow var(--transition), background var(--transition);
+}
+.project-card.visible { opacity: 1; transform: translateY(0); }
+.project-card:nth-child(1) { transition-delay: 0.05s; }
+.project-card:nth-child(2) { transition-delay: 0.15s; }
+.project-card:nth-child(3) { transition-delay: 0.25s; }
+.project-card:nth-child(4) { transition-delay: 0.35s; }
+
+/* ── ABOUT PANELS ── */
+.about-left, .about-right {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.about-left.visible, .about-right.visible { opacity: 1; transform: translateY(0); }
+.about-right { transition-delay: 0.15s; }
+
+/* ── MOCK CHART STAGGER ── */
+.mock-chart div { animation: chart-grow 1.5s ease-out both; }
+.mock-chart div:nth-child(1) { animation-delay: 0.1s; }
+.mock-chart div:nth-child(2) { animation-delay: 0.2s; }
+.mock-chart div:nth-child(3) { animation-delay: 0.3s; }
+.mock-chart div:nth-child(4) { animation-delay: 0.4s; }
+.mock-chart div:nth-child(5) { animation-delay: 0.5s; }
+
+/* ── UX ENHANCEMENTS & BUG FIXES ── */
+.skill-card:hover, .project-card:hover {
+  transition-delay: 0s !important;
+}
+
+.hero-marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* ── ACCESSIBILITY: REDUCED MOTION ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .cursor, .cursor-trail, .noise, .about-image-deco { 
+    display: none !important; 
+  }
+  .reveal-up, .reveal-fade, .skill-card, .project-card, .about-left, .about-right {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
